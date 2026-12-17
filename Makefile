@@ -1,1 +1,1 @@
-include infrastructure/Makefile
+include infrastructure/flat.mk
